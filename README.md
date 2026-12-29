@@ -1,2 +1,3 @@
 # Wireshark-Traffic-Analysis
 
+This project with Wireshark is to look at the network/internet and how it works. Using common websites such as Wikipedia and example.com, we can see the events showing up on Wireshark. To take a closer look, we use the following filters: `dns`, to see what the Domain Name System is trying to find, and `tcp.flags.syn==1`, which allows us to only keep the events that sent out a request to connect. This project allows us to really understand how the internet works and the steps it needs to run a website. It also gives a lot of information about user data going out and coming in. This project shows us how a SOC analyst would have to think and check how safe their network is and how to prevent attacks
